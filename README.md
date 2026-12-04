@@ -49,6 +49,3 @@ Add your actual model performance metrics here.
    pip install -r requirements.txt
 3. Open the Jupyter Notebook.
 4. Run the notebook cells.
-
-## Author
-Your Name
